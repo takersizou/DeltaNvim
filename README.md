@@ -102,6 +102,19 @@
 
 </details>
 
+<details>
+  <summary>💻 Linux with Powershell</summary>
+
+  - **Clone the repository** to the location ```.config/```
+  - From the terminal, **go to the .config/DeltaNvim/ folder**
+  - Execute ```./installpwshlinux.ps1``` file
+  - Restart the terminal
+  
+  </details>
+
+</details>
+
+
 ---
 
 ## Install additional config requirements

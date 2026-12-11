@@ -1,2 +1,2 @@
-#!/bin/sh
-NVIM_APPNAME="DeltaNvim" nvim "$@"
+#!/usr/bin/env bash
+NVIM_APPNAME="DeltaNvim" exec nvim "$@"
