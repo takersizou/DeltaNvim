@@ -35,8 +35,15 @@ local plugins = {
     { 'nvim-tree/nvim-tree.lua',
         dependencies = { {'nvim-tree/nvim-web-devicons'} }
     },
-    { 'nvim-treesitter/nvim-treesitter'},
-    { 'petertriho/nvim-scrollbar'},
+    {
+        'nvim-treesitter/nvim-treesitter',
+        branch = 'main',
+        build = ':TSUpdate',
+    },
+    {
+        'petertriho/nvim-scrollbar',
+        branch = 'v1',
+    },
     { 'lewis6991/gitsigns.nvim'},
     { 'dgagn/diagflow.nvim' },
     { 'lewis6991/satellite.nvim'},

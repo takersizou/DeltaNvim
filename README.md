@@ -63,6 +63,15 @@
       
         ```nvm use v<LTSversion>```
         
+- **Cargo**
+    - **Linux:**
+
+    ```sudo apt install cargo```
+
+- **tree-sitter-cli** with NPM:
+
+    ```npm install -g --allow-scripts=tree-sitter-cli```    
+
 - **Deno**
     - **Windows:**
         - ```irm https://deno.land/install.ps1 | iex``` or check [Deno's Website](https://deno.com/) 
