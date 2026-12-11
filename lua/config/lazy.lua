@@ -26,6 +26,15 @@ local plugins = {
     },
 
     -- apariencia
+    {
+	dir = vim.fn.stdpath("config") .. "/deltafruit.dnvim",
+	name = "deltafruit",
+	lazy = false,
+	priority = 1000,
+	config = function()
+		vim.cmd.colorscheme("deltafruit")
+	end,
+    },
     { 'wuelnerdotexe/vim-enfocado'},
     { 'tiagovla/tokyodark.nvim'},
     { 'sontungexpt/sttusline'},
