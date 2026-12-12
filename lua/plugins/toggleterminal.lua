@@ -3,15 +3,15 @@ require("toggleterm").setup{
         if term.direction == "horizontal" then
             return 10
         elseif term.direction == "vertical" then
-            return vim.o.columns * 0.5
+            return vim.o.columns * 0.3
         end
     end,
     -- Comandos de toggle sencillos
-    open_mapping = [[<c-j>]],
+    open_mapping = [[<S-j>]],
     shade_terminals = true,
     start_in_insert = true,
     persist_size = true,
-    direction = 'horizontal',--'vertical', --'horizontal', | 'tab', | 'float',
+    direction = 'vertical',--'vertical', --'horizontal', | 'tab', | 'float',
     close_on_exit = true,
     shell = vim.o.shell,
 }

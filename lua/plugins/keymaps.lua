@@ -23,13 +23,13 @@ vim.api.nvim_set_keymap("n", "<A-Down>", ":exe 'resize ' .. (winheight(0) * 4/5)
 vim.api.nvim_set_keymap("n", "<A-Right>", ":exe 'vertical resize ' .. (winwidth(0) * 5/4)<CR>", {noremap = true, silent = true})
 vim.api.nvim_set_keymap("n", "<A-Left>", "<Leader>Left :exe 'vertical resize ' .. (winwidth(0) * 4/5)<CR>", {noremap = true, silent = true})
 
-vim.api.nvim_set_keymap("n", "hh", ":vsplit<CR>", {silent = true}) -- Crear split horizontal
-vim.api.nvim_set_keymap("n", "vv", ":split<CR>", {silent = true}) -- Crear split vertical
+vim.api.nvim_set_keymap("n", "fh", ":vsplit<CR>", {silent = true}) -- Crear split horizontal
+vim.api.nvim_set_keymap("n", "fv", ":split<CR>", {silent = true}) -- Crear split vertical
 
 -- moverse entre los splits
-vim.api.nvim_set_keymap("n", "<C-Left>", "<C-w>h", {silent = true})
-vim.api.nvim_set_keymap("n", "<C-Down>", "<C-w>j", {silent = true})
-vim.api.nvim_set_keymap("n", "<C-Up>", "<C-w>k", {silent = true})
-vim.api.nvim_set_keymap("n", "<C-Right>", "<C-w>l", {silent = true})
+vim.api.nvim_set_keymap("n", "<C-h>", "<C-w>h", {silent = true}) --Left
+vim.api.nvim_set_keymap("n", "<C-j>", "<C-w>j", {silent = true}) --Down
+vim.api.nvim_set_keymap("n", "<C-k>", "<C-w>k", {silent = true}) --Up
+vim.api.nvim_set_keymap("n", "<C-l>", "<C-w>l", {silent = true}) --Right
 
 vim.api.nvim_set_keymap("n", "<C-q>", ":lclose<bar>b#<bar>:bd #<CR>", {silent = true})

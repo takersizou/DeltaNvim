@@ -142,7 +142,7 @@
 
 # Features
 
-- **Integrated terminal** with <kbd>Ctrl</kbd> + <kbd>j</kbd>
+- **Integrated terminal** with <kbd>Shift</kbd> + <kbd>j</kbd>
 - **LSP server manager**, **DAP servers**, **linters** and **formatters** with ```:Mason```
 - A **file explorer tree** with <kbd>Ctrl</kbd> + <kbd>b</kbd>
 - **Quick and easy mappings** (👀 check lua/plugins/keymaps.lua file)
@@ -172,6 +172,7 @@
     - Enter ```julia``` in the terminal to start the REPL **if** the terminal failed to launch in the previous step
     - **(Note)** Check the lua/plugins/environment.lua file <u>if you prefer</u> to use a different terminal for REPL (specifically the vim.g.slime_target assignment) -> por defecto (wezterm para windows) -->
 
+- Multiple splits with <kbd>fh</kbd> (Horizontal Split (column)), and <kbd>fv</kbd> (Vertical Split (Row)), and Move with <kbd>Ctrl + h,j,k,l</kbd>. Close a split with <kbd>Space+iq</kbd>
 
 ## Errors
 
