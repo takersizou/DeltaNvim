@@ -33,3 +33,13 @@ end, {
   nargs = "?",
   desc = "Load Copilot Chat history",
 })
+
+vim.api.nvim_create_user_command("Savechat", function()
+  vim.ui.input({ prompt = "Chat name: " }, function(name)
+    if name and name ~= "" then
+      require("CopilotChat").save(name)
+    end
+  end)
+end, {
+  desc = "Save Copilot Chat history",
+})

@@ -201,7 +201,7 @@
 | `:CopilotChatStop` | Stop current output | :Stopchat |
 | `:CopilotChatReset` | Reset chat window |
 | `:CopilotChatSave <name>?` | Save chat history |
-| `:CopilotChatLoad <name>?` | Load chat history | :Loadchat <name> |
+| `:CopilotChatLoad <name>?` | Load chat history |
 | `:CopilotChatPrompts` | View/select prompt templates | :Prompts |
 | `:CopilotChatModels` | View/select available models | :Models |
 | `:CopilotChat<PromptName>` | Use specific prompt template |
