@@ -81,9 +81,14 @@ local plugins = {
         opts = {
 
             model = '', -- auto, gpt-5-mini, etc
-
             temperature = 0.1, -- Lower = focused, higher = creative
-            trusted_tools = nil, -- Require approval for all tool calls
+            trusted_tools = {
+                "file",
+                "glob",
+                "grep",
+                --"bash",
+                --"edit",
+            },
 
             window = {
                 layout = 'vertical', -- float, vertical, horizontal
@@ -103,6 +108,21 @@ local plugins = {
 
             separator = '━━',
             auto_fold = true, -- Automatically folds non-assistant messages
+
+            prompts = {
+                MyCustomPrompt = {
+                    prompt = 'Explain how it works.',
+                    system_prompt = 'You are very good at explaining stuff',
+                    mapping = '<leader>ccmc',
+                    description = 'My custom prompt description',
+                },
+                Yarrr = {
+                    system_prompt = 'You are fascinated by pirates, so please respond in pirate speak.',
+                },
+                NiceInstructions = {
+                    system_prompt = 'You are a nice coding tutor, so please respond in a friendly and helpful manner.',
+                }
+            },
             -- See Configuration section for options
         },
     },

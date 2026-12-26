@@ -12,6 +12,7 @@ require('plugins.environment')
 require('plugins.autosave')
 require('plugins.autopairs')
 require('plugins.dnvimdashboard')
+require('plugins.copilotchatkeymaps')
 
 -- apariencia
 require('plugins.themes')

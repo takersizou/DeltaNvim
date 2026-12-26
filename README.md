@@ -187,6 +187,26 @@
 
 - You can list chat models through ```:CopilotChatModels``` OR specify it in the option ```model = '',``` in the ```lua/config/lazy.lua``` file -> ```CopilotC-Nvim/CopilotChat.nvim opts``` plugin 
 
+- You can add/edit your own prompts in the ```CopilotC-Nvim/CopilotChat.nvim prompts``` section in the ```lua/config/lazy.lua``` file
+
+### Useful CopilotChat Commands
+
+```
+| Command | Description | DeltaNvim |
+|---|---|---|
+| `:CopilotChat <input>?` | Open chat with optional input |
+| `:CopilotChatOpen` | Open chat window | :Newchat |
+| `:CopilotChatClose` | Close chat window |
+| `:CopilotChatToggle` | Toggle chat window | :Chat OR |
+| `:CopilotChatStop` | Stop current output | :Stopchat |
+| `:CopilotChatReset` | Reset chat window |
+| `:CopilotChatSave <name>?` | Save chat history |
+| `:CopilotChatLoad <name>?` | Load chat history | :Loadchat <name> |
+| `:CopilotChatPrompts` | View/select prompt templates | :Prompts |
+| `:CopilotChatModels` | View/select available models | :Models |
+| `:CopilotChat<PromptName>` | Use specific prompt template |
+```
+
 ## Errors
 
 <details>
