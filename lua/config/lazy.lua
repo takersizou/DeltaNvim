@@ -72,6 +72,40 @@ local plugins = {
             vim.api.nvim_create_user_command('PeekClose', require('peek').close, {})
         end,
     },
+    {
+        "CopilotC-Nvim/CopilotChat.nvim",
+        dependencies = {
+            { "nvim-lua/plenary.nvim", branch = "master" },
+        },
+        build = "make tiktoken",
+        opts = {
+
+            model = '', -- auto, gpt-5-mini, etc
+
+            temperature = 0.1, -- Lower = focused, higher = creative
+            trusted_tools = nil, -- Require approval for all tool calls
+
+            window = {
+                layout = 'vertical', -- float, vertical, horizontal
+                position = 'right',
+                width = 0.35, -- Fixed width in columns
+                --height = 20, -- Fixed height in rows
+                border = 'rounded', -- 'single', 'double', 'rounded', 'solid'
+                title = 'Copilot Chat',
+                zindex = 100, -- Ensure window stays on top
+            },
+
+            headers = {
+                user = 'You',
+                assistant = 'Copilot',
+                tool = '🔧 Tool',
+            },
+
+            separator = '━━',
+            auto_fold = true, -- Automatically folds non-assistant messages
+            -- See Configuration section for options
+        },
+    },
 
     -- lg/lsp
     { 'neovim/nvim-lspconfig' },

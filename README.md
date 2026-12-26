@@ -87,6 +87,13 @@
         <a href="https://github.com/neovim/neovim-releases/releases">https://github.com/neovim/neovim-releases/releases</a>
     - **Linux (Arch Linux)**
         ```sudo pacman -S neovim```
+
+- Tiktoken-core (**If** you'll use [CopilotChat Plugin](https://github.com/CopilotC-Nvim/CopilotChat.nvim) (Optional))
+
+    - **Linux (based on Debian):**
+
+        - ```pip install tiktoken```
+
 # Usage
 
 <details>
@@ -173,6 +180,12 @@
     - **(Note)** Check the lua/plugins/environment.lua file <u>if you prefer</u> to use a different terminal for REPL (specifically the vim.g.slime_target assignment) -> por defecto (wezterm para windows) -->
 
 - Multiple splits with <kbd>fh</kbd> (Horizontal Split (column)), and <kbd>fv</kbd> (Vertical Split (Row)), and Move with <kbd>Ctrl + h,j,k,l</kbd>. Close a split with <kbd>Space+iq</kbd>
+
+## Features / Instructions related to CopilotChat Plugin
+
+- You need to set Copilot chat in the IDE enabled in GitHub settings
+
+- You can list chat models through ```:CopilotChatModels``` OR specify it in the option ```model = '',``` in the ```lua/config/lazy.lua``` file -> ```CopilotC-Nvim/CopilotChat.nvim opts``` plugin 
 
 ## Errors
 
