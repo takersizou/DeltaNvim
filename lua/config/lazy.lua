@@ -80,6 +80,8 @@ local plugins = {
         build = "make tiktoken",
         opts = {
 
+            system_prompt = require("config.prompts.yourownprompt"),
+
             model = '', -- auto, gpt-5-mini, etc
             temperature = 0.1, -- Lower = focused, higher = creative
             trusted_tools = {
@@ -114,12 +116,6 @@ local plugins = {
             },
 
             prompts = {
-                MyCustomPrompt = {
-                    prompt = 'Explain how it works.',
-                    system_prompt = 'You are very good at explaining stuff',
-                    mapping = '<leader>ccmc',
-                    description = 'My custom prompt description',
-                },
                 Yarrr = {
                     system_prompt = 'You are fascinated by pirates, so please respond in pirate speak.',
                 },
