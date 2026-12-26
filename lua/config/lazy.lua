@@ -109,6 +109,10 @@ local plugins = {
             separator = '━━',
             auto_fold = true, -- Automatically folds non-assistant messages
 
+            mappings = {
+                reset = false,
+            },
+
             prompts = {
                 MyCustomPrompt = {
                     prompt = 'Explain how it works.',
