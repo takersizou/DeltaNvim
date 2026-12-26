@@ -191,21 +191,20 @@
 
 ### Useful CopilotChat Commands
 
-```
 | Command | Description | DeltaNvim |
 |---|---|---|
 | `:CopilotChat <input>?` | Open chat with optional input |
 | `:CopilotChatOpen` | Open chat window | :Newchat |
 | `:CopilotChatClose` | Close chat window |
-| `:CopilotChatToggle` | Toggle chat window | :Chat OR |
+| `:CopilotChatToggle` | Toggle chat window | :Chat OR <kbd>space</kbd> + <kbd>h</kbd> |
 | `:CopilotChatStop` | Stop current output | :Stopchat |
 | `:CopilotChatReset` | Reset chat window |
-| `:CopilotChatSave <name>?` | Save chat history |
+| `:CopilotChatSave <name>?` | Save chat history | :Savechat |
 | `:CopilotChatLoad <name>?` | Load chat history |
 | `:CopilotChatPrompts` | View/select prompt templates | :Prompts |
 | `:CopilotChatModels` | View/select available models | :Models |
-| `:CopilotChat<PromptName>` | Use specific prompt template |
-```
+| `:CopilotChat<PromptName>` | Use specific prompt template | in the copilot chat ```/nameOfPrompt + text or request``` |
+
 
 ## Errors
 
