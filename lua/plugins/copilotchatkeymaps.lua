@@ -1,7 +1,6 @@
-vim.api.nvim_create_user_command("Chat", function()
-  vim.cmd("CopilotChatToggle")
-end, {
+vim.keymap.set("n", "<leader>h", "<cmd>CopilotChatToggle<CR>", {
   desc = "Toggle Copilot Chat",
+  silent = true,
 })
 
 vim.api.nvim_create_user_command("Newchat", function()
