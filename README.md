@@ -68,9 +68,10 @@
 
     ```sudo apt install cargo```
 
-- **tree-sitter-cli** with NPM:
+- **tree-sitter-cli**:
 
-    ```npm install -g --allow-scripts=tree-sitter-cli```    
+    <!-- ```npm install -g --allow-scripts=tree-sitter-cli``` -->
+    ```cargo install --locked tree-sitter-cli```
 
 - **Deno**
     - **Windows:**
