@@ -187,7 +187,7 @@
 
 - You can list chat models through ```:CopilotChatModels``` OR specify it in the option ```model = '',``` in the ```lua/config/lazy.lua``` file -> ```CopilotC-Nvim/CopilotChat.nvim opts``` plugin 
 
-- You can add/edit your own prompts in the ```CopilotC-Nvim/CopilotChat.nvim prompts``` section in the ```lua/config/lazy.lua``` file
+- You can add/edit your own prompts in the ```CopilotC-Nvim/CopilotChat.nvim prompts``` section in the ```lua/config/lazy.lua``` file, and Use them in the chat through ```/nameOfPrompt``` and your message or request
 
 ### Useful CopilotChat Commands
 
