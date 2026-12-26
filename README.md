@@ -204,7 +204,7 @@
 | `:CopilotChatLoad <name>?` | Load chat history |
 | `:CopilotChatPrompts` | View/select prompt templates | :Prompts |
 | `:CopilotChatModels` | View/select available models | :Models |
-| `:CopilotChat<PromptName>` | Use specific prompt template | in the copilot chat ```/nameOfPrompt + text or request``` |
+| `:CopilotChat<PromptName>` | Use specific prompt template | Specify your main prompt in the ```system_prompt = require("config.prompts.yourownprompt")``` section of lazy.lua file in the CopilotChat plugin call |
 
 
 ## Errors
